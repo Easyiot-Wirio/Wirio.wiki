@@ -1,9 +1,10 @@
 Press the Setup button located at the WiRIO device to allow the device to go into Wi-Fi SSID/Password Configuration Mode.
 When the device go into Configuration Mode, the Link indicator LED (Red Color) will turn in to ["Double Blink"](#Indicator_State) state.
 
-In the Configuration Mode, the WiRIO device will turn itself into Wi-Fi Access Point. Go to your Notebook computer and connect your Notebook Computer to the WiRIO device access point.
+In the Configuration Mode, the WiRIO device will turn itself into Wi-Fi Access Point. 
+Lunch the WiRIO Device Configuration program in your Notebook Computer. Connect your Notebook computer Wi-Fi network to the WiRIO device access point.
 
-Once Connected, lunch the WiRIO Device Configuration program.
+Once Connected, 
 
 ![](https://github.com/Easyiot-Wirio/Doc/blob/master/Image/Wirio2%20Configuration%20Step.png)
 
