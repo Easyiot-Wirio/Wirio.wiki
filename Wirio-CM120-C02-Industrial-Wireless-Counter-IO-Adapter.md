@@ -1,9 +1,9 @@
 ## Feature
 
-<img src="https://github.com/Easyiot-Wirio/Doc/blob/master/Image/WiRIO%20CM120-c02%202.jpg alt="CM120-C02" width="400"/>
+<img src="https://github.com/Easyiot-Wirio/Doc/blob/master/Image/WiRIO%20CM120-c02%202.jpg" alt="CM120-C02" width="400"/>
 
 ### Sensor and Sensor Port
-* One Sensing Input based on Infrared Proximity Sensor.
+* One Proximity Sensing Input Port based on Infrared Proximity Sensor.
 * High sensitivity, reliability and excellent long-term stability.
 * Adjustable detection distance from 3cm to 80cm.
 * Sensor output direct connect to the sensor port without any external component.
@@ -106,6 +106,5 @@ Proximity Sensor Dimension
 
 
 # Other information
-* [AM2320 Datasheet](https://github.com/Easyiot-Wirio/Doc/blob/master/Sensor/AM2320-Aosong.pdf)
-* [CM120-C01 Specification](https://github.com/Easyiot-Wirio/Doc/blob/master/CM120%20Spec/Wirio%20CM120-C01%20Industrial%20Wireless%20Temperature%20and%20Humidity%20Adapter%20Spec.pdf)
-
+* [CM120-C01 Specification](https://github.com/Easyiot-Wirio/Doc/blob/master/CM120%20Spec/Wirio%20CM120-C02%20Industrial%20Wireless%20Counter%20IO%20Adapter.pdf)
+* [Further info on NPN type connection](https://automation-insights.blog/2011/01/18/industrial-sensing-fundamentals-back-to-the-basics-npn-vs-pnp/)
