@@ -1,4 +1,3 @@
-# WiRIO
 ## Industrial Wireless Remote Monitoring and Control Devices
 WiRIO devices provide a simple way for system integrator to implement various Remote Monitoring and Remote Output Control for various industrial short floor process.
 All the WiRIO devices are communication through Wi-Fi network thus provide a faster and easier implementation. On top of the Wi-Fi secure encryption, all the communication between the WMS2 server and the WiRIO are end to end encrypted with AES-128.
