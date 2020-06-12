@@ -86,10 +86,13 @@
 # Physical Dimension Specification
 
 <img src="https://github.com/Easyiot-Wirio/Doc/blob/master/Image/CM120-Top%20View.jpg" alt="CM-120 Dimension (Top View)" width="400"/>
-
+CM-120 Dimension (Top View)
+ 
 <img src="https://github.com/Easyiot-Wirio/Doc/blob/master/Image/CM120-Side%20View.jpg" alt="CM-120 Dimension (Side View)" width="400"/>
+CM-120 Dimension (Side View)
 
 <img src="https://github.com/Easyiot-Wirio/Doc/blob/master/Image/AM2320%20Dimension.png" alt="Sensor Dimension (in mm)" width="400"/>
+Sensor Dimension (in mm)
 
 # Other information
 * [AM2320 Datasheet](https://github.com/Easyiot-Wirio/Doc/blob/master/Sensor/AM2320-Aosong.pdf)
