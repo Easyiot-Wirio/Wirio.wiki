@@ -70,5 +70,28 @@
 | |HT20, MCS7 (65Mbps, 72.2Mbps):-67dBm|
 |Security	| WEP/WPA-PSK/WPA2-PSK|
 
+## System Power	
+|Attribute | Value|
+|----------|------|
+|Input Voltage	|9V to 24V DC|
+|Current Usage	|250mA @ 12V, 125mA @ 24V|
+|Output Supply Port	|5V @ 1A Max or According to Input voltage @ 1A Max|
 
+# Environment Specification
+|Attribute | Value|
+|----------|------|
+|Operating Temperature	|0°C  to 70°C|
+|Storage Temperature	|-40°C  to 85°C, <90%RH|
+
+# Physical Dimension Specification
+
+<img src="https://github.com/Easyiot-Wirio/Doc/blob/master/Image/CM120-Top%20View.jpg" alt="CM-120 Dimension (Top View)" width="400"/>
+
+<img src="https://github.com/Easyiot-Wirio/Doc/blob/master/Image/CM120-Side%20View.jpg" alt="CM-120 Dimension (Side View)" width="400"/>
+
+<img src="https://github.com/Easyiot-Wirio/Doc/blob/master/Image/AM2320%20Dimension.png" alt="Sensor Dimension (in mm)" width="400"/>
+
+# Other information
+* [AM2320 Datasheet](https://github.com/Easyiot-Wirio/Doc/blob/master/Sensor/AM2320-Aosong.pdf)
+* [CM120-C01 Specification](https://github.com/Easyiot-Wirio/Doc/blob/master/CM120%20Spec/Wirio%20CM120-C01%20Industrial%20Wireless%20Temperature%20and%20Humidity%20Adapter%20Spec.pdf)
 
