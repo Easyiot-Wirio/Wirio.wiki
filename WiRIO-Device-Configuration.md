@@ -1,5 +1,5 @@
 Press the Setup button located at the WiRIO device to allow the device to go into Wi-Fi SSID/Password Configuration Mode.
-When the device go into Configuration Mode, the Link indicator LED (Red Color) will turn in to "Double Link" state.
+When the device go into Configuration Mode, the Link indicator LED (Red Color) will turn in to ["Double Blink"](#Indicator_State) state.
 
 In the Configuration Mode, the WiRIO device will turn itself into Wi-Fi Access Point. Go to your Notebook computer and connect your Notebook Computer to the WiRIO device access point.
 
@@ -13,3 +13,12 @@ Once Connected, lunch the WiRIO Device Configuration program.
 4. Once setting is fill in accordingly, press the "UPDATE SETTING" button to send the setting to the WiRIO Device.
 5. When configuration is done, the device reboot and try to connect to the server using the latest setting provided.
 
+<a name="Indicator_State"></a>
+## WiRIO Device Status Indicator (Red Color LED)
+The Indicator LED on and off display sequence will indicate the current network status of the WiRIO Device.
+| LED Sequence | Description | Device State |
+|--------------|--------------|-----------|
+| Slow Blink | Blink Once every 1.5~2sec | The device currently try to connect to Wi-Fi network |
+| Fast Blink | Blink Once every 1sec or less | The device connected to Wi-Fi network and now try to connect to WMS2 server|
+| On | LED constantly on | The device is currently linked to the WMS2 server |
+| Double Blink | Blink Twice every 1.5~2sec | The device is under configuration mode waiting to be connected by the PC's |
