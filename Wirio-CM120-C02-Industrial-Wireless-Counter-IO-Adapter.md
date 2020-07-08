@@ -106,5 +106,5 @@ Proximity Sensor Dimension
 
 
 # Other information
-* [CM120-C01 Specification](https://github.com/Easyiot-Wirio/Doc/blob/master/CM120%20Spec/Wirio%20CM120-C02%20Industrial%20Wireless%20Counter%20IO%20Adapter.pdf)
+* [CM120-C01 Specification](https://mega.nz/file/I3QmjQZZ#FDBTy_OkEdWTDIvj0w3sPjzvU9ZTqC7Ko8eqUhY2DTU)
 * [Further info on NPN type connection](https://automation-insights.blog/2011/01/18/industrial-sensing-fundamentals-back-to-the-basics-npn-vs-pnp/)
