@@ -102,5 +102,5 @@ Sensor Dimension (in mm)
 
 # Other information
 * [AM2320 Datasheet](https://github.com/Easyiot-Wirio/Doc/blob/master/Sensor/AM2320-Aosong.pdf)
-* [CM120-C01 Specification](https://github.com/Easyiot-Wirio/Doc/blob/master/CM120%20Spec/Wirio%20CM120-C01%20Industrial%20Wireless%20Temperature%20and%20Humidity%20Adapter%20Spec.pdf)
+* [CM120-C01 Specification](https://mega.nz/file/lzI2SYpT#57tiijuG3o2rfD2gm53JswmJnv9mbwjJcWp6lFZXjJw)
 
